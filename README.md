@@ -11,7 +11,7 @@ I’m interested in:
 
 Currently building:
 - Enterprise AI agents for financial/customer intelligence
-- Real-time AI systems
+- Real-time AI systems for HealthCare (SourcedAI)
 - End-to-end data pipelines
 
 ---
